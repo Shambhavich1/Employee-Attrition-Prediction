@@ -69,6 +69,4 @@ The final submission file contains two columns:
 - `id` – Employee ID.
 - `attrition` – Predicted probability of employee attrition (between 0 and 1).
 
-## Author
 
-Created as a machine learning project to explore employee attrition prediction using Python and machine learning techniques.
